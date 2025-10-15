@@ -1,0 +1,37 @@
+
+main img {
+    width: 100%;
+    height: auto;
+}
+
+section {
+    padding: 2rem 0;
+    /* min-height: 100vh; */
+}
+
+section>div>article>h3 {
+    min-height: 8rem;
+    line-height: 1.2;
+}
+
+section>div>p {
+    margin-bottom: 5rem;
+}
+
+article {
+    box-sizing: border-box;
+    width: 33%;
+    background-color: var(--celeste);
+    padding: 1.2rem;
+    border-radius: 4px;
+}
+
+article:hover {
+    transform: translate(-1%, -1%);
+    box-shadow: 2px 2px 5px rgba(1,1,1,0.8);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}

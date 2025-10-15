@@ -1,0 +1,25 @@
+
+footer {
+    background-color: var(--negro);
+    padding: 5rem 0;
+}
+
+footer ul {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    column-gap: 5%;
+}
+
+footer li a {
+    background-color: var(--negro);
+    color: var(--azulmunsell);
+    border-radius: 2px;
+    padding: 0.4rem 0.8rem;
+    text-decoration: none;
+}
+
+footer li a:hover {
+    background-color: var(--negro);
+    color: var(--celeste);
+}

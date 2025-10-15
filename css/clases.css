@@ -1,0 +1,196 @@
+
+.row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    column-gap: 2%;
+    align-items: center;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    column-gap: 2%;
+    align-items: left;
+}
+
+.anchomax {
+    width: 96%;
+    max-width: 1240px;
+    margin: 0 auto;
+    /* justify-self: center; */
+}
+
+.imgproyecto {
+    width: fit-content;
+    height: fit-content;
+    min-height: 40%;
+}
+
+.descripcion {
+    min-height: 8rem;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.otroportfolio {
+    width: 50%;
+    background-color: var(--colorotroportfolio);
+}
+
+.topneg {
+    margin-top: -12%;
+}
+
+.derecha {
+    text-align: right;
+}
+
+.izquierda {
+    text-align: left;
+}
+
+.centro {
+    text-align: center;
+}
+
+.bgclaro {
+    background-color: var(--airblue);
+}
+
+.bgoscuro {
+    background-color: var(--tiffanyblue);
+}
+
+.bgclaro2 {
+    background-color: var(--verdemanzanatransp);
+}
+
+.dostercios {
+    background-color: var(--verdemanzanatransp);
+    /* background-color: transparent; */
+    width: 66%;
+    padding-bottom: 25%;
+    padding: 1rem;
+    box-sizing: border-box;
+    padding: 5%;
+}
+
+.untercio {
+    /* width: 33%; */
+    width: 33%;
+    padding-bottom: 25%;
+    margin-right: 0;
+}
+
+.mitad {
+    width: 50%;
+}
+
+.itemscenter {
+    align-items: center;
+}
+
+.colordebug {
+    background-color: rgb(128, 21, 21);
+}
+
+.bordedebug {
+    border: 2px solid darkred;
+}
+
+.botonplay, .botonplay:link, .botonarriba, .botonarriba:link {
+    background-color: var(--azuldeepsky);
+    color: var(--indigo);
+    border-radius: 8px;
+    font-weight: bold;
+    padding: 0.6rem 2rem;
+}
+
+.botonplay:hover, .botonarriba:hover {
+    background-color: var(--negro);
+    color: var(--verdemanzana);
+}
+
+.botongit, .botongit:link {
+    background-color: transparent;
+    color: var(--azulmunsell);
+    border-radius: 8px;
+    font-weight: 500;
+    font-style: italic;
+    padding: 0.6rem 1rem;
+}
+
+.botongit:hover {
+    background-color: transparent;
+    color: var(--verdemanzana);
+}
+
+.enlace, .enlace:link {
+    text-decoration: none;
+    font-style: italic;
+    background-color: transparent;
+}
+
+.enlace:hover {
+    background-color: transparent;
+    text-decoration: none;
+}
+
+/* -------------- IDs ------------------------------------------ */
+#bienvenidos {
+    background-image: url("../img/img-binary-code.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 12rem 0;
+    color: var(--celeste);
+    text-shadow: 2px 2px 2px rgb(0,0,0);
+    position: relative;
+}
+
+#hero {
+    position: absolute;
+    left: 50%;
+    top: 25%;
+    transform: translate(-50%, -50%);
+    z-index: 4;
+}
+
+#hero>img {
+    width: 30vh;
+    height: 30vh;
+    border-radius: 50%;
+    box-shadow: 1px 1px 9px #fff;
+}
+
+#bienvenidos>h1 {
+    margin-top: 8%;
+}
+
+#somos>.row.anchomax {
+    align-items: start;
+    padding: 8rem;
+}
+
+#somos>div {
+    align-items: flex-start;
+}
+
+#somos>div>div>img {
+    width: 50%;
+    height: auto;
+}
+
+#irarriba {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+    padding-right: 5rem;
+}
+
+#servicios>.row.anchomax {
+    align-items: stretch;
+}

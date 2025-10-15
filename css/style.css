@@ -1,0 +1,125 @@
+/* Autor Juan Eguía */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
+
+/* Este archivo Style.css es el principal. Los demás archivos .css enlazan con éste */
+@import url('./header.css');
+@import url('./main.css');
+@import url('./footer.css');
+@import url('./clases.css');
+
+:root {
+    --blanco: #f0f1f1;
+    --grisclaro: #dedfdf;
+    --grisoscuro: #cecfcf;
+    --negro: #111;
+    --negrogrisaceo: #555;
+    --azulprimary: #016FB9;
+    --azuldeepsky: #5CC8FF;
+    --richnegro: #051923;
+    --indigo: #16425B;
+    --azulmunsell: #068D9D;
+    --ultraviolet: #53599A;
+    --airblue: #6D9DC5;
+    --tiffanyblue: #80DED9;
+    --celeste: #AEECEF;
+    --verdemanzana: #A5BE00;
+    --verdemanzanatransp: rgba(66,148,38,0.3);
+    --colorotroportfolio: #BA91C2;
+    --fuente-montserrat: "Montserrat", sans-serif;
+    --fuente-oswald: "Oswald", sans-serif;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--fuente-montserrat);
+    font-size: 16px;
+    line-height: 2;
+    color: var(--richnegro);
+    scroll-behavior: smooth;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3.815rem;
+    font-family: var(--fuente-oswald);
+}
+
+h2 {
+    text-align: left;
+    font-size: 3.052rem;
+}
+
+h3 {
+    text-wrap: balance;
+    font-size: 2.441rem;
+}
+
+h4 {
+    font-size: 1.953rem;
+}
+
+h5 {
+    font-size: 1.583rem;
+}
+
+h6 {
+    font-size: 1.25rem;
+}
+
+li a {
+    display: block;
+}
+
+a, a:link {
+    background-color: var(--negro);
+    color: var(--azulmunsell);
+    border-radius: 4px;
+    padding: 0.4rem 0.8rem;
+    text-decoration: none;
+    transition: all 1s ease;
+}
+
+/* a:link {
+    background-color: var(--negro);
+    color: pink;
+    border-radius: 2px;
+    padding: 0.5rem 0.75rem;
+} */
+
+/* a:visited {
+    background-color: var(--negro);
+    color: red;
+} */
+
+a:hover {
+    background-color: var(--tiffanyblue);
+    color: var(--indigo);
+}
+
+/* 
+MEDIA QUERIES -----------------------------------
+*/
+@media screen and (max-width: 1024px) {
+    /* .bgoscuro {
+        background-color: #ff1100;
+    } */
+
+    html, body {
+        font-size: 16px;
+    }
+
+    .row {
+        flex-direction: column;
+        row-gap: 1rem;
+    }
+
+    article {
+        width: 100%;
+    }
+
+    section small {
+        display: none;
+    }
+}

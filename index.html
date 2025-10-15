@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Portfolio Juan Eguia</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+        <header>
+            <div>
+                <!-- <img src="img/logo.png" alt="imagen del logo"> -->
+                <p><a href="#inicio">Juan Eguía</a></p>
+
+                <nav>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Destacados</a></li>
+                        <li><a href="#somos">Proyectos</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main id="inicio">
+            <section class="bgclaro" id="bienvenidos">
+                <div id="hero">
+                    <img src="img/fotoJuan.jpg" alt="foto de Juan">
+                </div>
+
+                <h1>Bienvenidos a mi portfolio</h1>
+            </section>
+
+            <section id="servicios" class="bgoscuro">
+                <div class="anchomax">
+                    <h2>Algunos proyectos destacados</h2>
+
+                    <p>Soy un programador autodidacta al que le gusta principalmente replicar juegos clásicos arcade y juegos sencillo de todo tipo. La mayoría de los juegos están programados en Javascript, aunque también suelo emplear otros lenguajes como C#, Python o Java. También librerías y motores gráficos como Unity, Phaser, etc.</p>
+                </div>
+
+                <div class="row anchomax">
+                    <article>
+                        <div class="imgproyecto">
+                            <img src="img/img-testpaises.png" alt="imagen de mi juego Test paises">
+                        </div>
+
+                        <h3>Juego de preguntas</h3>
+
+                        <p class="descripcion">Juego tipo test aprovechando los datos de la API pública 
+                            <a href="https://restcountries.com/" target="_blank" title="Ir a restcountries" class="enlace">https://restcountries.com/</a> generando preguntas aleatorias.</p>
+
+                        <p class="izquierda"><a href="https://github.com/juan1639/Test-preguntas-paises" target="_blank" title="Ver proyecto en github" class="botongit">Github</a></p>
+
+                        <p class="derecha topneg"><a href="https://juan1639.github.io/Test-preguntas-paises/" target="_blank" title="Ir a la url para jugar" class="botonplay">Play</a></p>
+                    </article>
+
+                    <article>
+                        <div class="imgproyecto">
+                            <img src="img/img-conecta4.png" alt="imagen de mi juego conecta 4">
+                        </div>
+
+                        <h3>Conecta 4</h3>
+
+                        <p class="descripcion">Juego clásico de mesa Conecta 4 programado en javascript usando la etiqueta canvas.</p>
+
+                        <p class="izquierda"><a href="https://github.com/juan1639/Cuatro-raya-js-canvas" target="_blank" title="Ver proyecto en github" class="botongit">Github</a></p>
+
+                        <p class="derecha topneg"><a href="https://juan1639.github.io/Cuatro-raya-js-canvas" target="_blank" title="Ir a la url para jugar" class="botonplay">Play</a></p>
+                    </article>
+
+                    <article>
+                        <div class="imgproyecto">
+                            <img src="img/img-pacman.png" alt="imagen mi clon del Pacman">
+                        </div>
+
+                        <h3>Clon del Pacman</h3>
+
+                        <p class="descripcion">Clon del juego clásico arcade Pacman programado en javascript usando la librería Phaser.</p>
+
+                        <p class="izquierda"><a href="https://github.com/juan1639/PacClon-vite-phaser" target="_blank" title="Ver proyecto en github" class="botongit">Github</a></p>
+
+                        <p class="derecha topneg"><a href="https://juan1639.github.io/PacClon-vite-phaser" target="_blank" title="Ir a la url para jugar" class="botonplay">Play</a></p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="somos" class="bgclaro">
+                <div class="anchomax">
+                    <h2>Todos mis proyectos en mi otro portfolio</h2>
+                </div>
+
+                <div class="row anchomax">
+                    <p>En esta sección podrás visitar mi otro portfolio en el que están entre otras cosas, todos mis proyectos ordenados por categorías, lenguajes, etc.</p>
+
+                    <article class="otroportfolio">
+                        <div class="imgproyecto">
+                            <img src="img/img-portfolio-particulas.png" alt="imagen mi otro portfolio">
+                        </div>
+
+                        <p class="derecha topneg"><a href="https://juaneguia-portfolio.netlify.app/" target="_blank" title="Ir al otro portfolio" class="botonplay">Ver</a></p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="contacto" class="bgoscuro">
+                <div class="anchomax">
+
+                    <h2>Contacto</h2>
+
+                    <div class="row anchomax">
+                        <div class="mitad bordedebug">
+                            <ul>
+                                <li><a href="https://maps.app.goo.gl/WmRh47UQfakR13E28" target="_blank" title="Ver mapa">Plaza Garellano</a></li>
+                                <li><a href="tel:123456789">123 456 789</a></li>
+                                <li><a href="mailto:info@micorreo.com">info@micorreo.com</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="mitad bordedebug">
+                            <!-- 'name' es para base de datos y 'id' del input esta conectado al 'for' del label -->
+                            <form action="" method="">
+                                <label for="nombre">Nombre</label>
+                                <input type="text" name="nombre" id="nombre" placeholder="nombre">
+
+                                <label for="email">Email</label>
+                                <input type="email" name="email" id="email" placeholder="email">
+
+                                <label for="telefono">Teléfono</label>
+                                <input type="tel" name="telefono" id="telefono" placeholder="teléfono">
+
+                                <p>Con que género te identificas?</p>
+                                <label for="hombre"><input type="radio" name="genero" id="hombre">Hombre</label>
+                                <label for="mujer"><input type="radio" name="genero" id="mujer">Mujer</label>
+                                <label for="noteimporta"><input type="radio" name="genero" id="noteimporta">No te importa</label>
+
+                                <label for="">Tu mensaje</label>
+                                <textarea name="" id="" cols="50" rows="10"></textarea>
+
+                                <label for="">Tu mensaje</label>
+                                <textarea id="mensaje" cols="50" rows="10"></textarea>
+                                
+                                <label for="aceptacion">
+                                    <input type="checkbox" name="aceptacion" id="aceptacion" required>
+                                    Acepto la política de privacidad
+                                </label>
+
+                                <input type="submit" name="" id="" value="Enviar formulario">
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="irarriba" class="bgoscuro">
+                <div>
+                    <p><a href="#inicio" title="click para ir al principio de la pagina" class="botonarriba">Ir arriba</a></p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="anchomax">
+                <nav>
+                    <ul>
+                        <li><a href="">Politica cookies</a></li>
+                        <li><a href="">Politica privacidad</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </footer>
+        
+    </body>
+</html>
