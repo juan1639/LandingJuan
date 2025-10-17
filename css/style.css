@@ -7,6 +7,7 @@
 @import url('./main.css');
 @import url('./footer.css');
 @import url('./clases.css');
+@import url('./ids.css');
 
 :root {
     --blanco: #f0f1f1;
@@ -107,7 +108,39 @@ MEDIA QUERIES -----------------------------------
     } */
 
     html, body {
-        font-size: 16px;
+        font-size: 12px;
+    }
+
+    /* .menu-boton {
+        display: flex;
+        cursor: pointer;
+        color: var(--celeste);
+        font-family: var(--fuente-montserrat);
+        font-size: large;
+    } */
+
+    /* nav #menu:checked + ul {
+        display: flex;
+        flex-direction: column;
+    } */
+
+    nav #menu + ul {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+    }
+
+    #bienvenidos {
+        padding: 12rem 0;
+    }
+
+    #hero>img {
+        width: 20vh;
+        height: 20vh;
+    }
+
+    #bienvenidos>h1 {
+        margin-top: 8%;
     }
 
     .row {

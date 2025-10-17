@@ -15,6 +15,9 @@
                 <p><a href="#inicio">Juan Eguía</a></p>
 
                 <nav>
+                    <label for="menu" class="menu-boton">MENU</label>
+                    <input type="checkbox" id="menu">
+                    
                     <ul>
                         <li><a href="#inicio">Inicio</a></li>
                         <li><a href="#servicios">Destacados</a></li>
@@ -110,46 +113,44 @@
 
                     <h2>Contacto</h2>
 
-                    <div class="row anchomax">
-                        <div class="mitad bordedebug">
-                            <ul>
-                                <li><a href="https://maps.app.goo.gl/WmRh47UQfakR13E28" target="_blank" title="Ver mapa">Plaza Garellano</a></li>
-                                <li><a href="tel:123456789">123 456 789</a></li>
-                                <li><a href="mailto:info@micorreo.com">info@micorreo.com</a></li>
-                            </ul>
+                    <div class="column columncenter anchomax">
+                        <div>
+                            <p><a href="mailto:juaneguiabad1639@gmail.com" class="botongit">juaneguiabad1639@gmail.com</a></p>
                         </div>
 
-                        <div class="mitad bordedebug">
-                            <!-- 'name' es para base de datos y 'id' del input esta conectado al 'for' del label -->
-                            <form action="" method="">
+                        
+                        <!-- 'name' es para base de datos y 'id' del input esta conectado al 'for' del label -->
+                        <form action="" method="">
+                            <fieldset>
                                 <label for="nombre">Nombre</label>
-                                <input type="text" name="nombre" id="nombre" placeholder="nombre">
+                                <input type="text" name="nombre" id="nombre" placeholder="Nombre">
 
                                 <label for="email">Email</label>
-                                <input type="email" name="email" id="email" placeholder="email">
+                                <input type="email" name="email" id="email" placeholder="Email">
 
                                 <label for="telefono">Teléfono</label>
-                                <input type="tel" name="telefono" id="telefono" placeholder="teléfono">
+                                <input type="tel" name="telefono" id="telefono" placeholder="Teléfono">
+                            </fieldset>
 
+                            <fieldset>
                                 <p>Con que género te identificas?</p>
                                 <label for="hombre"><input type="radio" name="genero" id="hombre">Hombre</label>
                                 <label for="mujer"><input type="radio" name="genero" id="mujer">Mujer</label>
                                 <label for="noteimporta"><input type="radio" name="genero" id="noteimporta">No te importa</label>
+                            </fieldset>
 
-                                <label for="">Tu mensaje</label>
-                                <textarea name="" id="" cols="50" rows="10"></textarea>
-
-                                <label for="">Tu mensaje</label>
-                                <textarea id="mensaje" cols="50" rows="10"></textarea>
+                            <fieldset class="terminoscondiciones">
+                                <label for=""></label>
+                                <textarea id="mensaje" cols="50" rows="10" placeholder="Tu mensaje..."></textarea>
                                 
                                 <label for="aceptacion">
                                     <input type="checkbox" name="aceptacion" id="aceptacion" required>
                                     Acepto la política de privacidad
                                 </label>
+                            </fieldset>
 
-                                <input type="submit" name="" id="" value="Enviar formulario">
-                            </form>
-                        </div>
+                            <input type="submit" name="" id="botonenviarform" value="Enviar formulario">
+                        </form>
                     </div>
                 </div>
             </section>

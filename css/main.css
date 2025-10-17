@@ -34,4 +34,30 @@ article:hover {
 form {
     display: flex;
     flex-direction: column;
+    align-items: center;
+    width: 60%;
+    align-self: center;
+}
+
+form>fieldset, form>.terminoscondiciones {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    border-radius: 6px;
+    width: 80%;
+    padding: 2rem 5rem 3rem 5rem;
+    margin: 5% 0;
+    gap: 1rem;
+}
+
+form>.terminoscondiciones {
+    border: none;
+}
+
+form input, form textarea {
+    font-style: italic;
+    padding: 0.5rem 0.5rem;
+    border-radius: 4px;
+    outline: none;
+    border: 1px solid;
 }

@@ -1,0 +1,84 @@
+
+#menu {
+    display: none;
+}
+
+#bienvenidos {
+    background-image: url("../img/img-binary-code.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 12rem 0;
+    color: var(--celeste);
+    text-shadow: 2px 2px 2px rgb(0,0,0);
+    position: relative;
+}
+
+#hero {
+    position: absolute;
+    left: 50%;
+    top: 25%;
+    transform: translate(-50%, -50%);
+    z-index: 4;
+}
+
+#hero>img {
+    width: 30vh;
+    height: 30vh;
+    border-radius: 50%;
+    box-shadow: 1px 1px 9px #fff;
+}
+
+#bienvenidos>h1 {
+    margin-top: 8%;
+}
+
+#somos>.row.anchomax {
+    align-items: start;
+    padding: 8rem;
+}
+
+#somos>div {
+    align-items: flex-start;
+}
+
+#somos>div>div>img {
+    width: 50%;
+    height: auto;
+}
+
+#irarriba {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+    padding-right: 5rem;
+}
+
+#servicios>.row.anchomax {
+    align-items: stretch;
+}
+
+#contacto>div>div {
+    justify-items: center;
+}
+
+#mensaje {
+    border-radius: 4px;
+}
+
+#botonenviarform {
+    font-weight: bold;
+    font-style: normal;
+    font-size: medium;
+    color: var(--negro);
+    background-color: var(--azulprimary);
+    padding: 0.8rem 1.8rem;
+    border: none;
+}
+
+#botonenviarform:hover {
+    font-size: medium;
+    color: var(--negro);
+    background-color: var(--celeste);
+}
